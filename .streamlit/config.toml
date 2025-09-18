@@ -1,0 +1,7 @@
+[theme]
+base="light"                        # o "dark"
+primaryColor="#C08497"              # color principal (botones, selectbox, etc.)
+backgroundColor="#FFF9EC"           # fondo de la app
+secondaryBackgroundColor="#4C86A8"  # cuadros laterales y widgets
+textColor="#1C1F33"                 # texto
+font="sans serif"                   # sans serif, serif o monospace
